@@ -18,8 +18,8 @@ from types import SimpleNamespace
 from unittest.mock import MagicMock
 from urllib.parse import urlparse
 
-import pytest
 from minio.error import S3Error
+import pytest
 
 from elyra.util.cos import CosClient
 from elyra.util.cos import join_paths
